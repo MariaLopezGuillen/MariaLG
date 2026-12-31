@@ -160,3 +160,20 @@
     yearEl.textContent = new Date().getFullYear();
   }
 })();
+/* Formulario de contacto: abre el correo del visitante con el mensaje
+   ya redactado. Sin claves ni servicios externos que puedan fallar. */
+(() => {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const name = document.getElementById('contact-name').value.trim();
+    const email = document.getElementById('contact-email').value.trim();
+    const message = document.getElementById('contact-message').value.trim();
+    const subject = encodeURIComponent(`Oportunidad laboral — ${name}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    const status = document.getElementById('contact-form-status');
+    if (status) status.textContent = 'Abriendo tu aplicación de correo con el mensaje listo…';
+    window.location.href = `mailto:marialgwork@gmail.com?subject=${subject}&body=${body}`;
+  });
+})();

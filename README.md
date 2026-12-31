@@ -1,11 +1,15 @@
-# MariaLG
-👋 ¡Hola! Soy María M. López, desarrolladora web full stack junior y técnica informática.
-Me apasiona construir soluciones digitales con estilo y propósito — desde webs corporativas en WordPress hasta proyectos personalizados con Laravel, PHP y JavaScript.
+# María López — Portfolio
 
-💡 Siempre estoy en modo aprendizaje: ampliando mis conocimientos en ciberseguridad, frameworks modernos y buenas prácticas de desarrollo.
-🛠️ Me gusta que mi código sea limpio, útil y (por qué no) un poco bonito.
-🤝 Además, disfruto colaborar en proyectos que mezclen creatividad, tecnología y trabajo en equipo.
+Desarrolladora Full Stack en Sevilla, disponible para incorporarme a un equipo
+de desarrollo (presencial, híbrido o remoto).
 
-🚀 Acabo de finalizar mis estudios de Desarrollo de Aplicaciones Web (CFGS) y sigo buscando nuevos retos donde crecer como desarrolladora y aportar valor real.
+- **Stack principal:** Laravel · PHP · React · JavaScript/TypeScript · MySQL · WordPress/WooCommerce
+- **Portfolio:** https://maria-lg.vercel.app/
+- **GitHub:** https://github.com/MariaLopezGuillen
+- **LinkedIn:** https://www.linkedin.com/in/mar%C3%ADa-m-l%C3%B3pez-guill%C3%A9n-7a3529258/
+- **Contacto:** marialgwork@gmail.com
 
-📍 Sevilla | 💬 Inglés medio | 💻 #HTML #CSS #JavaScript #Laravel #WordPress #GitHub
+Técnica Superior en Desarrollo de Aplicaciones Web, con base en Sistemas
+Microinformáticos y Redes. Desde 2023 desarrollo proyectos completos —backend,
+base de datos, interfaz, rendimiento, SEO técnico y despliegue— para clientes
+reales y como proyectos propios.

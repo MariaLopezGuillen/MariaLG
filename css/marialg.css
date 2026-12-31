@@ -1619,3 +1619,40 @@ h1, h2, h3, h4 {
     --container-width: 1360px;
   }
 }
+/* -------------------------------------------------------------
+   14. MEJORAS ENFOQUE EMPLEO (2026-12-31)
+------------------------------------------------------------- */
+.hero-proof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-8);
+  list-style: none;
+}
+.hero-proof li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.95rem;
+}
+.hero-proof strong { color: var(--text-primary); font-size: var(--text-sm); }
+.hero-proof span { color: var(--text-tertiary); font-size: var(--text-xs); }
+.project-meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-bright);
+  margin-bottom: var(--space-2);
+}
+.skill-card--principal { border-color: var(--accent-line); background: var(--accent-dim); }
+.cert-card { cursor: default; }
+.contact-form-note { color: var(--text-tertiary); font-size: var(--text-xs); margin-top: var(--space-3); }
+.footer-links { margin-top: var(--space-2); }
+.footer-links a { color: var(--text-secondary); }
+.footer-links a:hover { color: var(--accent-bright); }
+:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
+@media (max-width: 1024px) { .hero-proof { justify-content: center; } }
